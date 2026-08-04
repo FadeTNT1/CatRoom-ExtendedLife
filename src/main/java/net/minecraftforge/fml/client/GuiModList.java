@@ -69,7 +69,6 @@ import org.lwjgl.opengl.GL11;
 
 /**
  * @author cpw
- *
  */
 public class GuiModList extends GuiScreen
 {
@@ -341,6 +340,11 @@ public class GuiModList extends GuiScreen
     FontRenderer getFontRenderer()
     {
         return fontRenderer;
+    }
+
+    public GuiScreen getParent()
+    {
+        return mainMenu;
     }
 
     public void selectModIndex(int index)
@@ -625,4 +629,5 @@ public class GuiModList extends GuiScreen
             }
         }
     }
+
 }
